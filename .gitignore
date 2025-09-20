@@ -1,0 +1,22 @@
+# Ignore large data files by extension
+data/**/*.pkl
+data/**/*.mp4
+
+# Ignore large model files by extension or name
+pretrainedModel/**/*.h5
+pretrainedModel/**/*.ot
+pretrainedModel/**/*.onnx
+pretrainedModel/**/*.bin
+pretrainedModel/**/*.safetensors
+pretrainedModel/**/*.msgpack
+# Ignore specific hash-named files
+pretrainedModel/**/76df8425215fb9ede22e0393e356f82a99d84e79f078cd141afbbf9277460c8e
+
+# Standard Python ignores
+__pycache__/
+*.pyc
+venv/
+*.log
+
+# IMPORTANT: An exception rule to make sure .gitkeep files are NOT ignored
+!**/.gitkeep
